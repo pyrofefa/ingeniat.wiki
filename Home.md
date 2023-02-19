@@ -4,19 +4,19 @@
 Para registrar un nuevo usuario: 
 
 `{`
-    `"name" : "",`
-    `"lastName" : "",`
-    `"email" : "",`
-    `"password" : "",`
-    `"role" : ""`
+    `"name" : "Esteban",`
+    `"lastName" : "Flores",`
+    `"email" : "tes@test.com",`
+    `"password" : "unaprueba",`
+    `"role" : "alto"`
 `}`
 
 Los roles pueden ser: 
-*  basico - permiso de acceso
-*  medio - permiso de acceso y consulta
-*  medio alto - Permiso de acceso y agregar
-*  alto medio - permiso de acceso, consulta, agregar y actualizar
-*  alto - Permiso de acceso, consulta, agregar, actualizar y eliminar
+*  "basico" - permiso de acceso
+*  "medio" - permiso de acceso y consulta
+*  "medio alto" - Permiso de acceso y agregar
+*  "alto medio" - permiso de acceso, consulta, agregar y actualizar
+*  "alto" - Permiso de acceso, consulta, agregar, actualizar y eliminar
 
 # api/v1/auth/login | POST 
 Para entrar y generar el token 
