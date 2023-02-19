@@ -14,7 +14,7 @@ Para registrar un nuevo usuario:
 Los roles pueden ser: 
 *  basico - permiso de acceso
 *  medio - permiso de acceso y consulta
-*  medio alto - Permiso de de acceso y agregar
+*  medio alto - Permiso de acceso y agregar
 *  alto medio - permiso de acceso, consulta, agregar y actualizar
 *  alto - Permiso de acceso, consulta, agregar, actualizar y eliminar
 
@@ -49,3 +49,6 @@ Vista de publicaciones
 
 # api/v1/publications/:id | DELETE  
 Eliminar publicación
+
+
+### Enviar el token generado por medio de bearer token
