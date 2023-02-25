@@ -1,6 +1,6 @@
 [Welcome to the ingeniat wiki!]
 
-# api/v1/auth/users | POST 
+# api/v1/users | POST 
 Para registrar un nuevo usuario: 
 
 `{`
